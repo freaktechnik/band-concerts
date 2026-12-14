@@ -96,11 +96,13 @@ class ConcertSeries {
             ],
             'public' => true,
             'show_in_nav_menus' => false,
+            'show_in_rest' => true,
             'supports' => [
                 'title',
                 'editor',
                 'revisions',
-                'thumbnail'
+                'thumbnail',
+                'excerpt',
             ],
             'has_archive' => true,
             'rewrite' => [

@@ -171,7 +171,7 @@ class Concert {
                         <label><?php _e('Eintritt (CHF)', BC_TEXT_DOMAIN) ?> <input type="number" min="-1" step="1" name="<?php echo $concert_id ?>fee" value="<?php echo $concert['fee'] ?>"<?php echo $cancelled ? 'readonly' : '' ?>></label>
                     </p>
                     <p class="bc_concert_row fbevent">
-                        <label><?php _e('Facebook Event', BC_TEXT_DOMAIN) ?> <input type="url" name="<?php echo $concert_id ?>fbevent" value="<?php echo $concert['fbevent'] ?>"<?php echo $cancelled ? ' readonly' : '' ?>></label>
+                        <label><?php _e('Ticket Shop', BC_TEXT_DOMAIN) ?> <input type="url" name="<?php echo $concert_id ?>fbevent" value="<?php echo $concert['fbevent'] ?>"<?php echo $cancelled ? ' readonly' : '' ?>></label>
                     </p>
                     <p class="bc_concert_row">
                         <label><?php _e('Abgesagt', BC_TEXT_DOMAIN) ?> <input type="checkbox" name="<?php echo $concert_id ?>cancelled" class="bc_concert_cancelled"<?php echo $cancelled ? ' checked' : '' ?> value="cancel"></label>

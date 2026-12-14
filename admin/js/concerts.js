@@ -137,7 +137,7 @@ jQuery(document).ready(function() {
         p3.appendChild(label3);
         wrapper.appendChild(p3);
 
-        label4.appendChild(document.createTextNode("Facebook Event "));
+        label4.appendChild(document.createTextNode("Ticket Shop "));
         input4.type = "url";
         input4.name = concert_id + "fbevent";
         label4.appendChild(input4);

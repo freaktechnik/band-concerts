@@ -115,7 +115,7 @@ class Plugin {
     }
 
     public function onGetPosts(\WP_Query $query) {
-        if($query->is_singular() && $query->query_vars['post_type'] == Concert::POST_TYPE) {
+        if($query->is_singular() && in_array('post_type', $query->query_vars) && $query->query_vars['post_type'] == Concert::POST_TYPE) {
             $query->set('suppress_filters', true);
             $query->set('post_status', [ 'any', 'auto-draft', 'draft' ]);
             $query->set('perm', 'readable');
